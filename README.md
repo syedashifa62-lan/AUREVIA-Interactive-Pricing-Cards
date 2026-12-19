@@ -24,19 +24,18 @@ The website presents different membership options while maintaining a consistent
 - CSS3
 - JavaScript
 
+
 ## 📸 Screenshots
 
 ### 1. Home Section
-
-![Home Section]\(screenshots/home.png)
+![Home Section](screenshots/home.png)
 
 ### 2. Memberships Section
-
-![Memberships Section]\(screenshots/memberships.png)
+![Memberships Section](screenshots/memberships.png)
 
 ### 3. Benefits Section
+![Benefits Section](screenshots/benefits.png)
 
-![Benefits Section]\(screenshots/benefits.png)
 
 ## 📁 Project Structure
 
