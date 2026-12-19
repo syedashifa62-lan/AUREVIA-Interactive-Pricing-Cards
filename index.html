@@ -1,0 +1,383 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore AUREVIA's creative digital membership plans.">
+    <title>AUREVIA | Creative Memberships</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Background Effects -->
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <a href="#" class="logo">
+            <span class="logo-icon">A</span>
+            AUREVIA<span class="logo-dot">.</span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#plans">Memberships</a>
+            <a href="#features">Benefits</a>
+        </nav>
+
+        <a href="#plans" class="nav-button">Explore Plans <span>↗</span></a>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+
+            <div class="announcement">
+                <span class="announcement-dot"></span>
+                YOUR CREATIVE JOURNEY STARTS HERE
+            </div>
+
+            <h1>
+                Unlock Your<br>
+                <span class="gradient-text">Creative Potential.</span>
+            </h1>
+
+            <p class="hero-description">
+                One membership. Endless possibilities.
+                Discover the resources, tools, and inspiration
+                you need to bring your ideas to life.
+            </p>
+
+            <a href="#plans" class="primary-button">
+                Discover Memberships <span>→</span>
+            </a>
+
+            <div class="hero-stats">
+                <div>
+                    <h3>50+</h3>
+                    <p>Creative Resources</p>
+                </div>
+                <span class="stat-divider"></span>
+                <div>
+                    <h3>4</h3>
+                    <p>Flexible Plans</p>
+                </div>
+                <span class="stat-divider"></span>
+                <div>
+                    <h3>100%</h3>
+                    <p>Creative Freedom</p>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Pricing Section -->
+        <section class="pricing-section" id="plans">
+
+            <div class="section-heading">
+                <span class="section-label">MEMBERSHIP PLANS</span>
+
+                <h2>Choose Your <span class="gradient-text">Experience.</span></h2>
+
+                <p>
+                    Find the perfect plan to match your creativity
+                    and take your ideas further.
+                </p>
+            </div>
+
+            <!-- Billing Toggle -->
+            <div class="billing-wrapper">
+
+                <span class="billing-label active-label" id="monthlyLabel">
+                    Monthly
+                </span>
+
+                <label class="switch">
+                    <input type="checkbox" id="billingToggle">
+                    <span class="slider"></span>
+                </label>
+
+                <span class="billing-label" id="yearlyLabel">
+                    Yearly
+                    <span class="save-tag">SAVE 20%</span>
+                </span>
+
+            </div>
+
+            <!-- Filters -->
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Plans</button>
+                <button class="filter-btn" data-filter="basic">Basic</button>
+                <button class="filter-btn" data-filter="premium">Premium</button>
+            </div>
+
+            <!-- Pricing Cards -->
+            <div class="pricing-grid" id="pricingGrid">
+
+                <!-- Starter -->
+                <article class="pricing-card" data-category="basic">
+
+                    <div class="card-icon starter-icon">✦</div>
+
+                    <span class="plan-category">BASIC PLAN</span>
+
+                    <h3>Starter</h3>
+
+                    <p class="card-description">
+                        Your first step into a world of creativity.
+                    </p>
+
+                    <div class="price-area">
+                        <div class="price">
+                            <span class="currency">$</span>
+                            <span class="amount" data-monthly="9" data-yearly="86">9</span>
+                            <span class="period">/month</span>
+                        </div>
+                        <p class="billing-note">Billed monthly</p>
+                    </div>
+
+                    <button class="choose-btn" data-plan="Starter">
+                        Get Started <span>→</span>
+                    </button>
+
+                    <div class="feature-divider"></div>
+
+                    <p class="feature-title">WHAT'S INCLUDED</p>
+
+                    <ul class="feature-list">
+                        <li>✓ 5 Creative Templates</li>
+                        <li>✓ Basic Digital Resources</li>
+                        <li>✓ Community Access</li>
+                        <li>✓ Standard Support</li>
+                    </ul>
+
+                </article>
+
+                <!-- Creator -->
+                <article class="pricing-card" data-category="basic">
+
+                    <div class="card-icon creator-icon">✧</div>
+
+                    <span class="plan-category">BASIC PLAN</span>
+
+                    <h3>Creator</h3>
+
+                    <p class="card-description">
+                        More tools to turn your ideas into reality.
+                    </p>
+
+                    <div class="price-area">
+                        <div class="price">
+                            <span class="currency">$</span>
+                            <span class="amount" data-monthly="19" data-yearly="182">19</span>
+                            <span class="period">/month</span>
+                        </div>
+                        <p class="billing-note">Billed monthly</p>
+                    </div>
+
+                    <button class="choose-btn" data-plan="Creator">
+                        Choose Creator <span>→</span>
+                    </button>
+
+                    <div class="feature-divider"></div>
+
+                    <p class="feature-title">WHAT'S INCLUDED</p>
+
+                    <ul class="feature-list">
+                        <li>✓ 20 Creative Templates</li>
+                        <li>✓ Premium Design Assets</li>
+                        <li>✓ Learning Guides</li>
+                        <li>✓ Priority Community Access</li>
+                    </ul>
+
+                </article>
+
+                <!-- Pro Studio -->
+                <article class="pricing-card popular-card" data-category="premium">
+
+                    <div class="popular-badge">✦ MOST POPULAR</div>
+
+                    <div class="card-icon pro-icon">◆</div>
+
+                    <span class="plan-category">PREMIUM PLAN</span>
+
+                    <h3>Pro Studio</h3>
+
+                    <p class="card-description">
+                        Everything you need to create without limits.
+                    </p>
+
+                    <div class="price-area">
+                        <div class="price">
+                            <span class="currency">$</span>
+                            <span class="amount" data-monthly="29" data-yearly="278">29</span>
+                            <span class="period">/month</span>
+                        </div>
+                        <p class="billing-note">Billed monthly</p>
+                    </div>
+
+                    <button class="choose-btn featured-btn" data-plan="Pro Studio">
+                        Go Pro <span>→</span>
+                    </button>
+
+                    <div class="feature-divider"></div>
+
+                    <p class="feature-title">WHAT'S INCLUDED</p>
+
+                    <ul class="feature-list">
+                        <li>✓ Unlimited Templates</li>
+                        <li>✓ Exclusive Creative Assets</li>
+                        <li>✓ Advanced Learning Guides</li>
+                        <li>✓ Priority Support</li>
+                    </ul>
+
+                </article>
+
+                <!-- Elite -->
+                <article class="pricing-card" data-category="premium">
+
+                    <div class="card-icon elite-icon">♛</div>
+
+                    <span class="plan-category">PREMIUM PLAN</span>
+
+                    <h3>Elite</h3>
+
+                    <p class="card-description">
+                        The ultimate experience for ambitious creators.
+                    </p>
+
+                    <div class="price-area">
+                        <div class="price">
+                            <span class="currency">$</span>
+                            <span class="amount" data-monthly="49" data-yearly="470">49</span>
+                            <span class="period">/month</span>
+                        </div>
+                        <p class="billing-note">Billed monthly</p>
+                    </div>
+
+                    <button class="choose-btn" data-plan="Elite">
+                        Go Elite <span>→</span>
+                    </button>
+
+                    <div class="feature-divider"></div>
+
+                    <p class="feature-title">WHAT'S INCLUDED</p>
+
+                    <ul class="feature-list">
+                        <li>✓ Everything in Pro Studio</li>
+                        <li>✓ Exclusive Collections</li>
+                        <li>✓ Personalized Resources</li>
+                        <li>✓ VIP Priority Support</li>
+                    </ul>
+
+                </article>
+
+            </div>
+
+            <p class="pricing-note">
+                All prices are demonstration prices. No actual payment is required.
+            </p>
+
+        </section>
+
+        <!-- Benefits Section -->
+        <section class="benefits-section" id="features">
+
+            <div class="section-heading">
+                <span class="section-label">WHY AUREVIA?</span>
+                <h2>More Than Just a <span class="gradient-text">Membership.</span></h2>
+                <p>Everything you need to make your creative journey worthwhile.</p>
+            </div>
+
+            <div class="benefits-grid">
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">✦</div>
+                    <h3>Unlimited Inspiration</h3>
+                    <p>Discover fresh resources and ideas to keep your creativity flowing.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">⚡</div>
+                    <h3>Flexible Memberships</h3>
+                    <p>Choose a membership that matches your needs and goals.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">◇</div>
+                    <h3>Premium Resources</h3>
+                    <p>Explore exclusive collections and useful creative materials.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Call To Action -->
+        <section class="cta-section">
+            <div class="cta-content">
+                <span class="section-label">YOUR NEXT CHAPTER</span>
+                <h2>Ready to Create Something <span class="gradient-text">Extraordinary?</span></h2>
+                <p>Find your plan and start exploring your creative potential.</p>
+                <a href="#plans" class="primary-button">Find Your Plan →</a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <a href="#" class="logo">
+            <span class="logo-icon">A</span>
+            AUREVIA<span class="logo-dot">.</span>
+        </a>
+
+        <p>© 2026 AUREVIA. Designed with creativity.</p>
+
+        <a href="#home" class="back-top">Back to top ↑</a>
+    </footer>
+
+    <!-- Plan Confirmation Modal -->
+    <div class="modal-overlay" id="planModal" aria-hidden="true">
+
+        <div class="modal">
+
+            <button class="close-modal" id="closeModal" aria-label="Close modal">
+                &times;
+            </button>
+
+            <div class="modal-icon">✦</div>
+
+            <span class="section-label">YOUR SELECTION</span>
+
+            <h2>Welcome to <span class="gradient-text">AUREVIA.</span></h2>
+
+            <p>You selected the following membership:</p>
+
+            <h3 id="selectedPlan">Pro Studio</h3>
+
+            <div class="modal-price" id="selectedPrice">$29/month</div>
+
+            <p class="modal-note">
+                This is a demonstration project. No payment will be processed.
+            </p>
+
+            <button class="primary-button modal-done" id="doneButton">
+                Sounds Great!
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
